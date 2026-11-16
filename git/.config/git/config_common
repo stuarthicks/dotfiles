@@ -1,10 +1,5 @@
 # vi: set ft=gitconfig sw=2 ts=2 expandtab #
 
-[user]
-  name = Stuart Hicks
-  email = stuarthicks@users.noreply.github.com
-  signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGj2nCwgSdu7thSxXWj3wCJsB4YxFNlqCEVwkzjME0Sa
-
 [init]
   defaultBranch = "main"
 
@@ -133,4 +128,4 @@
   root = rev-parse --show-toplevel
 
 [include]
-  path = config_work
+  path = config_local

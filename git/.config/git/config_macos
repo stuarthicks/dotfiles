@@ -1,9 +1,3 @@
 # vi: set ft=gitconfig sw=2 ts=2 expandtab #
 [include]
   path = config_common
-[credential "https://github.com"]
-	helper =
-	helper = !/run/current-system/sw/bin/gh auth git-credential
-[credential "https://gist.github.com"]
-	helper =
-	helper = !/run/current-system/sw/bin/gh auth git-credential
