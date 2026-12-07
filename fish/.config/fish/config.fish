@@ -61,6 +61,8 @@ if status is-interactive
     fish_add_path -g "$HOME/.whetuu/bin"
     whetuu init fish | source
 
+    atuin init fish | source
+
     set -g fish_greeting
     functions -c fish_prompt _original_fish_prompt 2>/dev/null
     function fish_prompt --description 'Write out the prompt'
